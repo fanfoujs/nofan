@@ -1,5 +1,16 @@
 const xoConfig = [
 	{
+		files: ['**/*.ts'],
+		languageOptions: {
+			parserOptions: {
+				projectService: {
+					// eslint-disable-next-line camelcase
+					EXPERIMENTAL_backend: 'tsgo',
+				},
+			},
+		},
+	},
+	{
 		prettier: true,
 		rules: {
 			'sort-imports': [
