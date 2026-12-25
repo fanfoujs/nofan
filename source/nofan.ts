@@ -13,7 +13,7 @@ import isWsl from 'is-wsl';
 import justSnakeCase from 'just-snake-case';
 import moment from 'moment';
 import terminalLink from 'terminal-link';
-import timeago from 'timeago.js';
+import {format as timeago} from 'timeago.js';
 import {colorsPrompt} from './prompts/colors.js';
 import {configPrompt} from './prompts/config.js';
 import {loginPrompt} from './prompts/login.js';
@@ -618,7 +618,7 @@ class Nofan {
 							? moment(new Date(status.createdAt))
 									.local()
 									.format('YYYY-MM-DD HH:mm:ss')
-							: timeago.format(status.createdAt)
+							: timeago(status.createdAt)
 					})`,
 				);
 				console.log(`${name} ${text} ${statusTimeAgo}`);
