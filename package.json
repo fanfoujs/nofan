@@ -1,6 +1,6 @@
 {
 	"name": "nofan",
-	"version": "3.0.0",
+	"version": "3.0.1",
 	"description": "CLI for Fanfou",
 	"license": "MIT",
 	"repository": "github:fanfoujs/nofan",
